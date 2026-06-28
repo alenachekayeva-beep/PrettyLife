@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>The Secret to Pretty Life</title>
+  <meta name="description" content="Pretty Amazon finds for face, clothing, travel, home, and technology." />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.sheetjs.com/xlsx-0.20.3/package/dist/xlsx.full.min.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a class="logo" href="#top">The Secret to Pretty Life</a>
+      <div class="nav-links">
+        <a href="#Pretty%20Face">Pretty Face</a>
+        <a href="#Pretty%20Clothing">Pretty Clothing</a>
+        <a href="#Pretty%20Travel">Pretty Travel</a>
+        <a href="#Pretty%20Home">Pretty Home</a>
+        <a href="#Pretty%20technology">Pretty Technology</a>
+      </div>
+    </nav>
+
+    <section class="hero" id="top">
+      <p class="eyebrow">Amazon finds, but make them pretty</p>
+      <h1>The secret to a pretty life starts with the little details.</h1>
+      <p class="hero-copy">Curated pastel finds for beauty, outfits, travel, home, and tech. Replace the sample products by editing <strong>Products.xlsx</strong>.</p>
+      <a class="hero-button" href="#products">Browse pretty finds</a>
+    </section>
+  </header>
+
+  <main>
+    <section class="notice">
+      <strong>Affiliate disclosure:</strong> This website contains affiliate links. As an Amazon Associate, I may earn from qualifying purchases at no extra cost to you.
+    </section>
+
+    <section class="controls" id="products">
+      <div>
+        <h2>Pretty Finds</h2>
+        <p>Use the search bar or choose a category.</p>
+      </div>
+      <input id="searchInput" type="search" placeholder="Search products..." aria-label="Search products" />
+    </section>
+
+    <section class="category-pills" id="categoryPills"></section>
+    <section id="productSections"></section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> The Secret to Pretty Life. Curated with love.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
